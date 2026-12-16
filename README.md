@@ -1,14 +1,11 @@
 <div align="center">
 
-### Hidetochi Rodriguez
+### Hidetochi
 
 **I build local-first AI products. Your data stays on your machine.**<br>
-AI & software engineer · Lima, Peru · shipping clinical AI in production by day, open source by night.
+AI & software engineer · AI in production by day, open source by night.
 
 <a href="https://x.com/hidechbuilds"><img src="https://img.shields.io/badge/X-@hidechbuilds-0E0E0F?style=flat-square&logo=x&logoColor=EEEAE1" alt="X: @hidechbuilds"></a>
-<!-- Email (pending Hidetochi's OK):
-<a href="mailto:junrodpro@gmail.com"><img src="https://img.shields.io/badge/email-junrodpro%40gmail.com-0E0E0F?style=flat-square&logo=gmail&logoColor=EEEAE1" alt="Email"></a>
--->
 
 </div>
 
@@ -63,6 +60,6 @@ AI & software engineer · Lima, Peru · shipping clinical AI in production by da
 
 <img src="https://count.getloli.com/@santa512?name=santa512&theme=nixietube-1&padding=6&offset=0&align=center&scale=0.6&pixelated=0&darkmode=auto" alt="profile views">
 
-<sub>ħ — an h, a cross, and the quantum of action. Build, build, build.</sub>
+<sub>ħ — an h and the quantum of action. Build, build, build.</sub>
 
 </div>
