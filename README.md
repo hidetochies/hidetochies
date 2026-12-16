@@ -5,7 +5,7 @@
 **I build local-first AI products. Your data stays on your machine.**<br>
 AI & software engineer · Lima, Peru · shipping clinical AI in production by day, open source by night.
 
-<a href="https://x.com/Hidescript"><img src="https://img.shields.io/badge/X-@Hidescript-0E0E0F?style=flat-square&logo=x&logoColor=EEEAE1" alt="X: @Hidescript"></a>
+<a href="https://x.com/hidechbuilds"><img src="https://img.shields.io/badge/X-@hidechbuilds-0E0E0F?style=flat-square&logo=x&logoColor=EEEAE1" alt="X: @hidechbuilds"></a>
 <!-- Email (pending Hidetochi's OK):
 <a href="mailto:junrodpro@gmail.com"><img src="https://img.shields.io/badge/email-junrodpro%40gmail.com-0E0E0F?style=flat-square&logo=gmail&logoColor=EEEAE1" alt="Email"></a>
 -->
