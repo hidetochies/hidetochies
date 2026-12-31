@@ -3,8 +3,9 @@
 <img src="assets/banner.png" alt="Hidetochi" width="100%">
 
 **I build local-first AI products. Your data stays on your machine.**<br>
-AI & software engineer · AI in production by day, open source by night.
+Software Developer · AI in production by day, open source by night.
 
+<a href="https://hidetochi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hidetochi-000000?style=flat-square" alt="Portfolio"></a>
 <a href="https://x.com/hidetochies"><img src="https://img.shields.io/badge/X-@hidetochies-000000?style=flat-square&logo=x&logoColor=FFFFFF" alt="X: @hidetochies"></a>
 
 </div>
